@@ -20,7 +20,12 @@ A small Windows domain I built in my home lab to learn how enterprise identity w
 1. Installed Windows Server and promoted it to a domain controller with AD DS and DNS
 2. Joined a Windows 11 client to the domain
 3. Designed an organizational unit (OU) structure so users and computers can be managed in groups
-4. Applied targeted Group Policies to those OUs for user management and security hardening
+4. Applied targeted Group Policies to those OUs for user management and security hardening:
+   - **Blocked Control Panel and PC settings** for selected users, so standard users can't change system configuration
+   - **Restricted access to specific computer settings** based on the user's OU
+   - **Limited desktop customization** (personalization settings) to keep workstations consistent
+
+   This is least privilege in practice: users get what they need for their role and nothing that lets them weaken the machine.
 
 ## Why it matters for security work
 

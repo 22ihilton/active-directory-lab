@@ -6,18 +6,18 @@ A small Windows domain I built in my home lab to learn how enterprise identity w
 
 | Component | Details |
 |---|---|
-| Domain controller | Windows Server VM with the AD DS and DNS roles |
+| Domain controller | Windows Server 2025 VM with the AD DS and DNS roles |
 | Client | Windows 11 VM joined to the domain |
 | Host | Runs in my [virtualized home lab](https://github.com/22ihilton/home-lab) |
 
 ```
 [ Windows 11 client ] ──── [ Domain controller: AD DS + DNS ]
-     (domain-joined)              Windows Server
+     (domain-joined)            Windows Server 2025
 ```
 
 ## What I built
 
-1. Installed Windows Server and promoted it to a domain controller with AD DS and DNS
+1. Installed Windows Server 2025 and promoted it to a domain controller with AD DS and DNS
 2. Joined a Windows 11 client to the domain
 3. Designed an organizational unit (OU) structure so users and computers can be managed in groups
 4. Applied targeted Group Policies to those OUs for user management and security hardening:
